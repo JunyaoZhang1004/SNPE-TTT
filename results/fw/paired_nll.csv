@@ -1,0 +1,11 @@
+model,contrast,paired_cases,available_pairs,excluded_unreliable_pairs,negative_favors,expected_formal_cases,mean_delta,pointwise_ci_low,pointwise_ci_high,wilcoxon_p,interpretation,complete,holm_p_family10
+fw,full_minus_source_only,32,77,45,full,100,-0.43054764465412915,-0.7196927978864288,-0.11183586100976926,0.0029474091716110706,pointwise mean bootstrap CI; Wilcoxon is a separate signed-rank hypothesis,False,0.029474091716110706
+fw,full_minus_scratch,54,94,40,full,100,0.08285661232584288,-0.1239568887134951,0.29655546368928143,0.5212230553363802,pointwise mean bootstrap CI; Wilcoxon is a separate signed-rank hypothesis,False,1.0
+fw,lora_minus_full,73,97,24,lora,100,-0.0896786425519815,-0.2831751442787529,0.08753781636394367,0.6983285746479343,pointwise mean bootstrap CI; Wilcoxon is a separate signed-rank hypothesis,False,1.0
+fw,grad_fpa_minus_full,70,97,27,grad_fpa,100,0.09570138671348652,-0.1155661442452975,0.297683798888019,0.026357511340056712,pointwise mean bootstrap CI; Wilcoxon is a separate signed-rank hypothesis,False,0.2108600907204537
+fw,grad_pea_minus_full,70,97,27,grad_pea,100,0.21284306405455744,0.021142922245331354,0.3993020822536205,0.004923852151013028,pointwise mean bootstrap CI; Wilcoxon is a separate signed-rank hypothesis,False,0.04431466935911725
+hopfield,full_minus_source_only,0,0,0,full,100,,,,,,,
+hopfield,full_minus_scratch,0,0,0,full,100,,,,,,,
+hopfield,lora_minus_full,0,0,0,lora,100,,,,,,,
+hopfield,grad_fpa_minus_full,0,0,0,grad_fpa,100,,,,,,,
+hopfield,grad_pea_minus_full,0,0,0,grad_pea,100,,,,,,,

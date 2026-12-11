@@ -1,0 +1,7 @@
+metric,left_method,right_method,n,left_better_count,median_paired_difference_left_minus_right,wilcoxon_p,holm_adjusted_p
+wasserstein,gradspace_ttt_v2,fullft,20,2,0.0478651872892999,0.0001049041748046,0.000314712524414
+wasserstein,gradspace_pea_v2,fullft,20,2,0.031375717412058,0.0004825592041015,0.0009651184082031
+wasserstein,gradspace_pea_v2,gradspace_ttt_v2,20,9,0.0051897298556193,0.7841262817382812,0.7841262817382812
+mmd_squared,gradspace_ttt_v2,fullft,20,5,0.0476999722759158,0.036233901977539,0.1087017059326171
+mmd_squared,gradspace_pea_v2,fullft,20,7,0.0670867598268691,0.058258056640625,0.11651611328125
+mmd_squared,gradspace_pea_v2,gradspace_ttt_v2,20,8,0.0230499981800342,1.0,1.0

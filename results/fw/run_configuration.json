@@ -1,0 +1,52 @@
+{
+  "configuration": {
+    "version": "lf-abm-2026-10-01-fw-paper-target-v2",
+    "training": {
+      "rounds": [
+        500,
+        500,
+        500,
+        1000
+      ],
+      "source_sims": 10000,
+      "fw_source_rounds": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "epochs": 300,
+      "patience": 20,
+      "batch_size": 50,
+      "samples": 5000,
+      "rank": 8,
+      "basis_batches": 4,
+      "learning_rate": 0.0005,
+      "norm_min": 10000,
+      "norm_max": 200000,
+      "norm_rse": 0.01
+    },
+    "project_root": ".",
+    "threads": 1,
+    "fw_beta": {
+      "source": 0.8,
+      "target": 1.0,
+      "control": 0.8
+    },
+    "fw_source_observation_policy": "independent prior draw, fixed seed 11021",
+    "hopfield_initial": "symmetrize and zero diagonal before latent simulation",
+    "hopfield_graph": "dense Cheb K3 lambda_max2 equivalent symmetric PyG ChebConv"
+  },
+  "created_at": "2026-10-01T20:40:50+0100",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+  "torch": "2.5.1",
+  "numpy": "1.26.4",
+  "machine": "Darwin JunyaodeMacBook-Air.local 24.6.0 Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132 arm64",
+  "cpu_count": 10
+}

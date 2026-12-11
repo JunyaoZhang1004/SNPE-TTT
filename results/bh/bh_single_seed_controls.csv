@@ -1,0 +1,3 @@
+task,method,seed,metric_seed,metric_samples,wasserstein,mmd_squared
+bh,scratch,123,90333,1000,0.6471,0.5756
+bh,no_adaptation,123,90333,1000,0.3554,0.6364

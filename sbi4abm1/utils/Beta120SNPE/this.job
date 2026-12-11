@@ -1,0 +1,11 @@
+task bh_beta120
+method maf
+nsims ['10000']
+outloc /Users/junyao/desktop/Python/sbi4abm-main/sbi4abm/utils
+scale None
+R 1
+save_sim_prior False
+sbc False
+sampler mh
+load_post 
+nw 15
